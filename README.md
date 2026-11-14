@@ -1,5 +1,20 @@
 # Stack Noise
 
+## Die Doomsday-Welt
+
+**Doomsday Radio ist eine Sendestation aus dem Jahr 2222** — Radio, Geschichten
+und Signale aus einer Zukunft, die noch verhindert werden kann. Ein unabhängiges
+Online-Radio als zusammenhängende Welt: automatisierte Sendungen, Musik,
+Hörspiele, Spiele und Werkzeuge. Jede Komponente ist ein eigener Sender im
+Netzwerk — dieser Service ist einer davon.
+
+```text
+SOURCE MATERIAL  --->  PRODUCTION  --->  TRANSMISSION  --->  YOU
+      lore            services          radio/CDN         [::]
+```
+
+`NO SIGNAL IS EVER TRULY LOST // EST. 2222`
+
 Interaktiver Doomsday-Radio-Empfänger für den Browser. Spielende stimmen
 Frequenz, Phase, Verstärkung und Farbkanäle ab und umgehen später die
 Stack-Störung über ein Patchfeld. Jede gelöste Stufe legt weitere Teile der
