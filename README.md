@@ -47,5 +47,5 @@ js/          Spiellogik, Signalmodell, Audio und Übersetzungen
 audio/       lokale Audioelemente
 ```
 
-Die Anwendung benötigt keinen Build-Schritt und hat derzeit keine eigene
-Deployment-Automation in diesem Repository.
+Die Anwendung benötigt keinen Build-Schritt und wird durch GitHub Actions mit
+Unit-Tests gegen Änderungen an `main` geprüft.
